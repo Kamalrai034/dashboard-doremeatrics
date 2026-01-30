@@ -1,0 +1,44 @@
+/* src/styles/layout.css */
+
+:root {
+  --sidebar-dark-width: 80px;
+  --max-site-width: 1440px;
+  --header-height: 64px;
+  --bg-color: #F5F7FA;
+}
+
+/* The root application container */
+.app-shell {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: #001529; /* Background for the dark sidebar area */
+}
+
+/* The area to the right of the dark sidebar */
+.main-content-region {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-color);
+  overflow: hidden;
+}
+
+/* The Centering Wrapper: This is where your 1440px logic lives */
+.layout-container-1440 {
+  width: 100%;
+  max-width: var(--max-site-width);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row; /* Aligns VelocitySidebar and the Dashboard Content */
+  height: 100%;
+  overflow: hidden;
+}
+
+/* Ensure the dashboard content itself scrolls, not the whole page */
+.dashboard-scroll-area {
+  flex-grow: 1;
+  overflow-y: auto;
+  padding: 24px;
+}
